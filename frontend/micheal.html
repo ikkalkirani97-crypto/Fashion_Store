@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Michael Kors</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="manish.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="designer-card">
+        <div class="profile-section">
+            <!-- Profile Image -->
+            <div class="img-container">
+                <img src="https://i.pinimg.com/736x/aa/bb/cc/aabbccddeeff00112233445566778899.jpg"
+                     alt="Michael Kors"
+                     onclick="openLightbox(this.src)">
+                <div class="zoom-icon">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+           
+            <h2>Michael Kors</h2>
+           
+            <div class="badges">
+                <span class="badge"><i class="fas fa-sun"></i> Jet-Set Style</span>
+                <span class="badge"><i class="fas fa-gem"></i> Luxury Lifestyle</span>
+            </div>
+
+            <p><b>Country:</b> United States</p>
+            <p><b>Specialty:</b> Ready-to-Wear & Accessories</p>
+            <p><b>Famous For:</b> Accessible Luxury & Handbags</p>
+            <p><b>Brand Founded:</b> 1981</p>
+        </div>
+
+        <div class="about-section">
+            <h3><i class="fas fa-user-tie"></i> About</h3>
+            <p>
+                Michael Kors is an American fashion designer known for creating
+                sophisticated, jet-set inspired luxury fashion. His brand blends
+                timeless elegance with modern glamour, offering ready-to-wear,
+                handbags, watches, and accessories that define accessible luxury.
+                He is also widely recognized for his role as a judge on Project Runway.
+            </p>
+        </div>
+
+        <div class="achievements">
+            <h3><i class="fas fa-trophy"></i> Major Achievements</h3>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Founded Michael Kors brand in 1981</li>
+                <li><i class="fas fa-check-circle"></i> Global expansion into accessories & watches</li>
+                <li><i class="fas fa-check-circle"></i> Judge on Project Runway</li>
+                <li><i class="fas fa-check-circle"></i> Built one of the most recognized luxury lifestyle brands</li>
+                <li><i class="fas fa-check-circle"></i> Awarded multiple CFDA honors</li>
+            </ul>
+        </div>
+
+        <div class="social-links">
+            <h3>Connect</h3>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/michaelkors/" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.michaelkors.com/" target="_blank" class="social-icon">
+                    <i class="fas fa-globe"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Full size">
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content gallery-modal">
+            <span class="close" onclick="closeGallery()">&times;</span>
+            <h2>Signature Collections</h2>
+           
+            <div class="gallery-container">
+                <button class="gallery-nav prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+               
+                <div class="gallery-slide active">
+                    <img src="https://i.pinimg.com/1200x/bb/cc/dd/bbccddeeff00112233445566778899aa.jpg" alt="Jet Set Collection">
+                    <div class="slide-info">
+                        <h3>Jet Set Collection</h3>
+                        <p>Luxury meets effortless travel style</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/cc/dd/ee/ccddeeff00112233445566778899aabb.jpg" alt="Handbags">
+                    <div class="slide-info">
+                        <h3>Iconic Handbags</h3>
+                        <p>Timeless designs with global appeal</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/dd/ee/ff/ddeeff00112233445566778899aabbcc.jpg" alt="Runway Glamour">
+                    <div class="slide-info">
+                        <h3>Runway Glamour</h3>
+                        <p>Modern sophistication & bold elegance</p>
+                    </div>
+                </div>
+               
+                <button class="gallery-nav next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+           
+            <div class="gallery-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content booking-modal">
+            <span class="close" onclick="closeBooking()">&times;</span>
+            <h2><i class="fas fa-gem"></i> Book Styling Consultation</h2>
+           
+            <form id="bookingForm" onsubmit="handleBooking(event)">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-shopping-bag"></i> Service Type</label>
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option value="ready">Ready-to-Wear</option>
+                        <option value="bags">Luxury Handbags</option>
+                        <option value="watches">Watches & Accessories</option>
+                        <option value="custom">Personal Styling</option>
+                    </select>
+                </div>
+               
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Request Appointment
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="manish.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sabyasachi Mukherjee</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="manish.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="designer-card">
+        <div class="profile-section">
+            <!-- Profile Image -->
+            <div class="img-container">
+                <img src="Sabyasachi Mukherjee1.jpg"
+                     alt="Sabyasachi Mukherjee"
+                     onclick="openLightbox(this.src)">
+                <div class="zoom-icon">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+           
+            <h2>Sabyasachi Mukherjee</h2>
+           
+            <div class="badges">
+                <span class="badge"><i class="fas fa-crown"></i> Bridal Couture King</span>
+                <span class="badge"><i class="fas fa-palette"></i> Heritage Revivalist</span>
+            </div>
+
+            <p><b>Country:</b> India</p>
+            <p><b>Specialty:</b> Bridal Couture & Luxury Ethnic Wear</p>
+            <p><b>Famous For:</b> Royal Bridal Lehengas</p>
+            <p><b>Brand Founded:</b> 1999</p>
+        </div>
+
+        <div class="about-section">
+            <h3><i class="fas fa-user-tie"></i> About</h3>
+            <p>
+                Sabyasachi Mukherjee is one of India’s most celebrated fashion designers,
+                known for reviving traditional Indian craftsmanship with a modern
+                luxury appeal. His bridal collections are famous for intricate embroidery,
+                rich fabrics, and regal aesthetics. Celebrities and brides worldwide
+                admire his timeless, heritage-inspired creations.
+            </p>
+        </div>
+
+        <div class="achievements">
+            <h3><i class="fas fa-trophy"></i> Major Achievements</h3>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Founded Sabyasachi brand in 1999</li>
+                <li><i class="fas fa-check-circle"></i> First Indian designer to collaborate with H&M</li>
+                <li><i class="fas fa-check-circle"></i> Showcased collections at New York & Lakmé Fashion Week</li>
+                <li><i class="fas fa-check-circle"></i> Global recognition for bridal couture</li>
+                <li><i class="fas fa-check-circle"></i> Promoter of Indian textile heritage</li>
+            </ul>
+        </div>
+
+        <div class="social-links">
+            <h3>Connect</h3>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/sabyasachiofficial/" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.sabyasachi.com/" target="_blank" class="social-icon">
+                    <i class="fas fa-globe"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Full size">
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content gallery-modal">
+            <span class="close" onclick="closeGallery()">&times;</span>
+            <h2>Signature Collections</h2>
+           
+            <div class="gallery-container">
+                <button class="gallery-nav prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+               
+                <div class="gallery-slide active">
+                    <img src="https://i.pinimg.com/1200x/22/33/44/22334455667788990011223344556677.jpg" alt="Bridal Lehenga">
+                    <div class="slide-info">
+                        <h3>Royal Bridal Lehenga</h3>
+                        <p>Intricate embroidery & regal craftsmanship</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/33/44/55/33445566778899001122334455667788.jpg" alt="Heritage Saree">
+                    <div class="slide-info">
+                        <h3>Heritage Sarees</h3>
+                        <p>Traditional textiles with modern elegance</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/44/55/66/44556677889900112233445566778899.jpg" alt="Runway Collection">
+                    <div class="slide-info">
+                        <h3>Runway Couture</h3>
+                        <p>Timeless luxury on global platforms</p>
+                    </div>
+                </div>
+               
+                <button class="gallery-nav next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+           
+            <div class="gallery-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content booking-modal">
+            <span class="close" onclick="closeBooking()">&times;</span>
+            <h2><i class="fas fa-gem"></i> Book Bridal Consultation</h2>
+           
+            <form id="bookingForm" onsubmit="handleBooking(event)">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-shopping-bag"></i> Service Type</label>
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option value="bridal">Bridal Couture</option>
+                        <option value="saree">Designer Sarees</option>
+                        <option value="jewelry">Heritage Jewelry</option>
+                        <option value="custom">Custom Design</option>
+                    </select>
+                </div>
+               
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Request Appointment
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="manish.js"></script>
+</body>
+</html>

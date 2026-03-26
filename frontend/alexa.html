@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Alexander McQueen</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="manish.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="designer-card">
+        <div class="profile-section">
+            <!-- Profile Image -->
+            <div class="img-container">
+                <img src="Alexander McQueen.jpg"
+                     alt="Alexander McQueen"
+                     onclick="openLightbox(this.src)">
+                <div class="zoom-icon">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+           
+            <h2>Alexander McQueen</h2>
+           
+            <div class="badges">
+                <span class="badge"><i class="fas fa-skull"></i> Avant-Garde</span>
+                <span class="badge"><i class="fas fa-theater-masks"></i> Dramatic Couture</span>
+            </div>
+
+            <p><b>Country:</b> United Kingdom</p>
+            <p><b>Specialty:</b> Avant-Garde & Theatrical Fashion</p>
+            <p><b>Famous For:</b> Dark Romanticism & Innovative Runway Shows</p>
+            <p><b>Brand Founded:</b> 1992</p>
+        </div>
+
+        <div class="about-section">
+            <h3><i class="fas fa-user-tie"></i> About</h3>
+            <p>
+                Alexander McQueen was a visionary British designer known for
+                pushing the boundaries of fashion through dramatic, emotional,
+                and sometimes controversial runway presentations. His designs
+                blended sharp tailoring with dark romanticism, creating
+                unforgettable fashion moments that reshaped the industry.
+            </p>
+        </div>
+
+        <div class="achievements">
+            <h3><i class="fas fa-trophy"></i> Major Achievements</h3>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Founded Alexander McQueen label in 1992</li>
+                <li><i class="fas fa-check-circle"></i> Served as Chief Designer at Givenchy (1996–2001)</li>
+                <li><i class="fas fa-check-circle"></i> Won British Designer of the Year four times</li>
+                <li><i class="fas fa-check-circle"></i> Known for iconic runway shows like “Plato’s Atlantis”</li>
+                <li><i class="fas fa-check-circle"></i> Left a lasting legacy in avant-garde couture</li>
+            </ul>
+        </div>
+
+        <div class="social-links">
+            <h3>Connect</h3>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/alexandermcqueen/" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.alexandermcqueen.com/" target="_blank" class="social-icon">
+                    <i class="fas fa-globe"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Full size">
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content gallery-modal">
+            <span class="close" onclick="closeGallery()">&times;</span>
+            <h2>Signature Collections</h2>
+           
+            <div class="gallery-container">
+                <button class="gallery-nav prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+               
+                <div class="gallery-slide active">
+                    <img src="https://i.pinimg.com/1200x/1b/2c/3d/1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q.jpg" alt="Plato's Atlantis">
+                    <div class="slide-info">
+                        <h3>Plato's Atlantis</h3>
+                        <p>Futuristic silhouettes & digital innovation</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPRO40ck4cP4B5MdNFqYET6n3A_KEuf_hHRw&s" alt="Savage Beauty">
+                    <div class="slide-info">
+                        <h3>Savage Beauty</h3>
+                        <p>Iconic exhibition celebrating McQueen’s legacy</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/3d/4e/5f/3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s.jpg" alt="Dark Romance">
+                    <div class="slide-info">
+                        <h3>Dark Romance</h3>
+                        <p>Sharp tailoring meets gothic elegance</p>
+                    </div>
+                </div>
+               
+                <button class="gallery-nav next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+           
+            <div class="gallery-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content booking-modal">
+            <span class="close" onclick="closeBooking()">&times;</span>
+            <h2><i class="fas fa-gem"></i> Book Private Consultation</h2>
+           
+            <form id="bookingForm" onsubmit="handleBooking(event)">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-shopping-bag"></i> Service Type</label>
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option value="couture">Haute Couture</option>
+                        <option value="evening">Evening Wear</option>
+                        <option value="custom">Custom Tailoring</option>
+                        <option value="runway">Runway Archive Pieces</option>
+                    </select>
+                </div>
+               
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Request Appointment
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="manish.js"></script>
+</body>
+</html>

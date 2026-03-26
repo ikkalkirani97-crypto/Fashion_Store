@@ -1,0 +1,59 @@
+body{
+background:#000;
+color:white;
+font-family: 'Poppins', sans-serif;
+margin:0;
+}
+
+.header{
+text-align:center;
+padding:60px 20px;
+}
+
+.header h1{
+color:gold;
+font-size:42px;
+}
+
+.product-container{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+padding:40px 80px;
+}
+
+.product-card{
+background:#111;
+border:1px solid gold;
+padding:20px;
+text-align:center;
+transition:0.3s;
+}
+
+.product-card:hover{
+transform:scale(1.05);
+}
+
+.product-card img{
+width:60%;
+height:300px;
+object-fit:cover;
+}
+
+.price{
+color:gold;
+font-size:18px;
+}
+
+button{
+background:gold;
+border:none;
+padding:10px 20px;
+margin-top:10px;
+cursor:pointer;
+font-weight:bold;
+}
+
+button:hover{
+background:#d4af37;
+}

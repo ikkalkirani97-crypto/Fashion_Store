@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manish Malhotra</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="manish.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="designer-card">
+        <div class="profile-section">
+            <!-- Profile Image - Clickable -->
+            <div class="img-container">
+                <img src="https://i.pinimg.com/736x/5b/7b/01/5b7b01a4df8244c59457c4cd875a0e95.jpg" 
+                     alt="Manish Malhotra" 
+                     onclick="openLightbox(this.src)">
+                <div class="zoom-icon">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            
+            <h2>Manish Malhotra</h2>
+            
+            <div class="badges">
+                <span class="badge"><i class="fas fa-star"></i> Bollywood's Favorite</span>
+                <span class="badge"><i class="fas fa-crown"></i> Couture King</span>
+            </div>
+
+            <p><b>Country:</b> India</p>
+            <p><b>Specialty:</b> Bollywood Costume Design & Bridal Couture</p>
+            <p><b>Famous For:</b> Transforming Bollywood fashion & Mirror work lehengas</p>
+            <p><b>Brand Founded:</b> 2005</p>
+        </div>
+
+       
+
+        <div class="about-section">
+            <h3><i class="fas fa-user-tie"></i> About</h3>
+            <p>
+                Manish Malhotra is India's most celebrated fashion designer and costume stylist,
+                revolutionizing Bollywood fashion since the 1990s. Known for his glamorous
+                designs and intricate craftsmanship, he has dressed the biggest stars in
+                Indian cinema and is synonymous with luxury bridal wear.
+            </p>
+        </div>
+
+        <div class="achievements">
+            <h3><i class="fas fa-trophy"></i> Major Achievements</h3>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> First costume designer to turn into a celebrity fashion designer</li>
+                <li><i class="fas fa-check-circle"></i> Dressed Bollywood icons from Sridevi to Deepika Padukone</li>
+                <li><i class="fas fa-check-circle"></i> Recipient of numerous Filmfare Awards for Best Costume Design</li>
+                <li><i class="fas fa-check-circle"></i> Launched his eponymous label featuring bridal couture and diffusion lines</li>
+                <li><i class="fas fa-check-circle"></i> Revolutionized Indian bridal fashion with modern silhouettes</li>
+            </ul>
+        </div>
+
+        <div class="social-links">
+            <h3>Connect</h3>
+            <div class="social-icons">
+                <a href="https://instagram.com/manishmalhotra05" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://manishmalhotra.in" target="_blank" class="social-icon">
+                    <i class="fas fa-globe"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Simple Lightbox - Fakt Image -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Full size">
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content gallery-modal">
+            <span class="close" onclick="closeGallery()">&times;</span>
+            <h2>Signature Collections</h2>
+            
+            <div class="gallery-container">
+                <button class="gallery-nav prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="gallery-slide active">
+                    <img src="https://i.pinimg.com/1200x/1a/2b/3c/1a2b3c4d5e6f7g8h9i0j.jpg" alt="Bridal Collection">
+                    <div class="slide-info">
+                        <h3>Noora Bridal Collection</h3>
+                        <p>Intricate mirror work and gold embroidery</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/2b/3c/4d/2b3c4d5e6f7g8h9i0j1k.jpg" alt="Couture Week">
+                    <div class="slide-info">
+                        <h3>India Couture Week 2023</h3>
+                        <p>Regal silhouettes meets contemporary glamour</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/3c/4d/5e/3c4d5e6f7g8h9i0j1k2l.jpg" alt="Diffusion Line">
+                    <div class="slide-info">
+                        <h3>Diffusion Line</h3>
+                        <p>Accessible luxury for modern millennials</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/4d/5e/6f/4d5e6f7g8h9i0j1k2l3m.jpg" alt="Celebrity Style">
+                    <div class="slide-info">
+                        <h3>Red Carpet Moments</h3>
+                        <p>Dressing Bollywood's biggest stars</p>
+                    </div>
+                </div>
+                
+                <button class="gallery-nav next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="gallery-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content booking-modal">
+            <span class="close" onclick="closeBooking()">&times;</span>
+            <h2><i class="fas fa-gem"></i> Book Private Consultation</h2>
+            
+            <form id="bookingForm" onsubmit="handleBooking(event)">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-phone"></i> Phone</label>
+                    <input type="tel" placeholder="+91 98765 43210" required>
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-shopping-bag"></i> Service Type</label>
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option value="bridal">Bridal Couture</option>
+                        <option value="occasion">Occasion Wear</option>
+                        <option value="menswear">Men's Ethnic</option>
+                        <option value="custom">Custom Design</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-calendar"></i> Preferred Date</label>
+                    <input type="date" required>
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-comment"></i> Special Requirements</label>
+                    <textarea placeholder="Tell us about your dream outfit..." rows="3"></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Request Appointment
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="manish.js"></script>
+</body>
+</html>

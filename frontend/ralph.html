@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ralph Lauren</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="manish.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="designer-card">
+        <div class="profile-section">
+            <!-- Profile Image -->
+            <div class="img-container">
+                <img src="Ralph Lauren.jpg"
+                     alt="Ralph Lauren"
+                     onclick="openLightbox(this.src)">
+                <div class="zoom-icon">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+           
+            <h2>Ralph Lauren</h2>
+           
+            <div class="badges">
+                <span class="badge"><i class="fas fa-flag-usa"></i> American Classic</span>
+                <span class="badge"><i class="fas fa-horse"></i> Polo Icon</span>
+            </div>
+
+            <p><b>Country:</b> United States</p>
+            <p><b>Specialty:</b> Luxury Lifestyle Fashion</p>
+            <p><b>Famous For:</b> Polo Ralph Lauren & Preppy American Style</p>
+            <p><b>Brand Founded:</b> 1967</p>
+        </div>
+
+        <div class="about-section">
+            <h3><i class="fas fa-user-tie"></i> About</h3>
+            <p>
+                Ralph Lauren is an iconic American fashion designer known for
+                defining timeless American style. He built a global luxury empire
+                inspired by sophistication, elegance, and the spirit of the
+                American Dream. From polo shirts to luxury evening wear, his
+                brand represents classic refinement and aspirational living.
+            </p>
+        </div>
+
+        <div class="achievements">
+            <h3><i class="fas fa-trophy"></i> Major Achievements</h3>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Founded Polo Ralph Lauren in 1967</li>
+                <li><i class="fas fa-check-circle"></i> Dressed U.S. Olympic teams multiple times</li>
+                <li><i class="fas fa-check-circle"></i> Created one of the world’s most recognized fashion logos</li>
+                <li><i class="fas fa-check-circle"></i> Expanded into luxury home, fragrance & lifestyle markets</li>
+                <li><i class="fas fa-check-circle"></i> Recipient of multiple CFDA Lifetime Achievement Awards</li>
+            </ul>
+        </div>
+
+        <div class="social-links">
+            <h3>Connect</h3>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/ralphlauren/" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.ralphlauren.com/" target="_blank" class="social-icon">
+                    <i class="fas fa-globe"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Full size">
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content gallery-modal">
+            <span class="close" onclick="closeGallery()">&times;</span>
+            <h2>Signature Collections</h2>
+           
+            <div class="gallery-container">
+                <button class="gallery-nav prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+               
+                <div class="gallery-slide active">
+                    <img src="https://hips.hearstapps.com/hmg-prod/images/gettyimages-605832996.jpg
+                              " alt="Polo Collection">
+                    <div class="slide-info">
+                        <h3>Polo Collection</h3>
+                        <p>Classic polo shirts & preppy essentials</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/7e/8f/9a/7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b.jpg" alt="Purple Label">
+                    <div class="slide-info">
+                        <h3>Purple Label</h3>
+                        <p>Luxury tailoring & refined craftsmanship</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/8f/9a/0b/8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c.jpg" alt="Evening Wear">
+                    <div class="slide-info">
+                        <h3>Evening Wear</h3>
+                        <p>Timeless elegance for red carpet moments</p>
+                    </div>
+                </div>
+               
+                <button class="gallery-nav next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+           
+            <div class="gallery-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content booking-modal">
+            <span class="close" onclick="closeBooking()">&times;</span>
+            <h2><i class="fas fa-gem"></i> Book Style Consultation</h2>
+           
+            <form id="bookingForm" onsubmit="handleBooking(event)">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-shopping-bag"></i> Service Type</label>
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option value="luxury">Luxury Collection</option>
+                        <option value="polo">Polo Line</option>
+                        <option value="evening">Evening Wear</option>
+                        <option value="custom">Custom Tailoring</option>
+                    </select>
+                </div>
+               
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Request Appointment
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="manish.js"></script>
+</body>
+</html>

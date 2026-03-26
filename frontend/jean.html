@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jean Paul Gaultier</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="manish.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="designer-card">
+        <div class="profile-section">
+            <!-- Profile Image -->
+            <div class="img-container">
+                <img src="Jean Paul Gaultier.jpg"
+                     alt="Jean Paul Gaultier"
+                     onclick="openLightbox(this.src)">
+                <div class="zoom-icon">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+           
+            <h2>Jean Paul Gaultier</h2>
+           
+            <div class="badges">
+                <span class="badge"><i class="fas fa-anchor"></i> Enfant Terrible</span>
+                <span class="badge"><i class="fas fa-star"></i> Avant-Garde Icon</span>
+            </div>
+
+            <p><b>Country:</b> France</p>
+            <p><b>Specialty:</b> Haute Couture & Experimental Fashion</p>
+            <p><b>Famous For:</b> Cone Bra & Nautical Stripes</p>
+            <p><b>Brand Founded:</b> 1982</p>
+        </div>
+
+        <div class="about-section">
+            <h3><i class="fas fa-user-tie"></i> About</h3>
+            <p>
+                Jean Paul Gaultier is one of France’s most daring and innovative
+                fashion designers. Known as the “Enfant Terrible” of fashion,
+                he challenged traditional norms with bold, theatrical designs.
+                From Madonna’s iconic cone bra corset to his signature nautical
+                stripes, Gaultier redefined modern couture with creativity and rebellion.
+            </p>
+        </div>
+
+        <div class="achievements">
+            <h3><i class="fas fa-trophy"></i> Major Achievements</h3>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Launched his fashion house in 1982</li>
+                <li><i class="fas fa-check-circle"></i> Designed Madonna’s Blonde Ambition Tour costumes (1990)</li>
+                <li><i class="fas fa-check-circle"></i> Creative Director at Hermès (2003–2010)</li>
+                <li><i class="fas fa-check-circle"></i> Known for breaking gender norms in fashion</li>
+                <li><i class="fas fa-check-circle"></i> Celebrated for theatrical haute couture shows</li>
+            </ul>
+        </div>
+
+        <div class="social-links">
+            <h3>Connect</h3>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/jeanpaulgaultier/" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.jeanpaulgaultier.com/" target="_blank" class="social-icon">
+                    <i class="fas fa-globe"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Full size">
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content gallery-modal">
+            <span class="close" onclick="closeGallery()">&times;</span>
+            <h2>Signature Collections</h2>
+           
+            <div class="gallery-container">
+                <button class="gallery-nav prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+               
+                <div class="gallery-slide active">
+                    <img src="https://i.pinimg.com/1200x/bb/22/cc/bb22cc33dd44ee55ff667788990011aa.jpg" alt="Cone Bra">
+                    <div class="slide-info">
+                        <h3>Cone Bra Corset</h3>
+                        <p>Iconic design worn by Madonna</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/cc/33/dd/cc33dd44ee55ff667788990011aabb22.jpg" alt="Nautical Collection">
+                    <div class="slide-info">
+                        <h3>Nautical Collection</h3>
+                        <p>Signature stripes & maritime inspiration</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/dd/44/ee/dd44ee55ff667788990011aabb2233cc.jpg" alt="Haute Couture">
+                    <div class="slide-info">
+                        <h3>Haute Couture</h3>
+                        <p>Theatrical & boundary-breaking creations</p>
+                    </div>
+                </div>
+               
+                <button class="gallery-nav next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+           
+            <div class="gallery-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content booking-modal">
+            <span class="close" onclick="closeBooking()">&times;</span>
+            <h2><i class="fas fa-gem"></i> Book Couture Consultation</h2>
+           
+            <form id="bookingForm" onsubmit="handleBooking(event)">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-shopping-bag"></i> Service Type</label>
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option value="couture">Haute Couture</option>
+                        <option value="evening">Evening Wear</option>
+                        <option value="custom">Custom Design</option>
+                        <option value="archive">Archive Pieces</option>
+                    </select>
+                </div>
+               
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Request Appointment
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="manish.js"></script>
+</body>
+</html>

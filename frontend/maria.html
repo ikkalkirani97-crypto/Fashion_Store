@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Maria Grazia Chiuri</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="manish.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="designer-card">
+        <div class="profile-section">
+            <!-- Profile Image -->
+            <div class="img-container">
+                <img src="Maria Grazia Chiuri.jpg"
+                     alt="Maria Grazia Chiuri"
+                     onclick="openLightbox(this.src)">
+                <div class="zoom-icon">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+           
+            <h2>Maria Grazia Chiuri</h2>
+           
+            <div class="badges">
+                <span class="badge"><i class="fas fa-female"></i> Feminist Voice</span>
+                <span class="badge"><i class="fas fa-gem"></i> Couture Leader</span>
+            </div>
+
+            <p><b>Country:</b> Italy</p>
+            <p><b>Specialty:</b> Haute Couture & Feminist Fashion</p>
+            <p><b>Famous For:</b> Dior’s Modern Feminine Aesthetic</p>
+            <p><b>Notable Role:</b> Creative Director of Dior (Since 2016)</p>
+        </div>
+
+        <div class="about-section">
+            <h3><i class="fas fa-user-tie"></i> About</h3>
+            <p>
+                Maria Grazia Chiuri is an influential Italian fashion designer and
+                the first female Creative Director of Dior. Known for blending
+                craftsmanship with strong feminist messaging, she introduced iconic
+                pieces like the “We Should All Be Feminists” T-shirt and modernized
+                Dior’s couture heritage with contemporary elegance.
+            </p>
+        </div>
+
+        <div class="achievements">
+            <h3><i class="fas fa-trophy"></i> Major Achievements</h3>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> First female Creative Director at Dior (2016)</li>
+                <li><i class="fas fa-check-circle"></i> Introduced feminist themes into luxury fashion</li>
+                <li><i class="fas fa-check-circle"></i> Revitalized Dior’s couture collections</li>
+                <li><i class="fas fa-check-circle"></i> Former Co-Creative Director at Valentino</li>
+                <li><i class="fas fa-check-circle"></i> Recognized globally for empowering design narratives</li>
+            </ul>
+        </div>
+
+        <div class="social-links">
+            <h3>Connect</h3>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/dior/" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.dior.com/" target="_blank" class="social-icon">
+                    <i class="fas fa-globe"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Full size">
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content gallery-modal">
+            <span class="close" onclick="closeGallery()">&times;</span>
+            <h2>Signature Collections</h2>
+           
+            <div class="gallery-container">
+                <button class="gallery-nav prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+               
+                <div class="gallery-slide active">
+                    <img src="https://i.pinimg.com/1200x/bc/de/f0/bcdef01234567890abcdef1234567890.jpg" alt="Dior Couture">
+                    <div class="slide-info">
+                        <h3>Dior Couture</h3>
+                        <p>Modern femininity with heritage craftsmanship</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/cd/ef/01/cdef01234567890abcdef1234567890ab.jpg" alt="Feminist Collection">
+                    <div class="slide-info">
+                        <h3>Feminist Statement Pieces</h3>
+                        <p>Empowering fashion with powerful messages</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/de/f0/12/def01234567890abcdef1234567890abc.jpg" alt="Runway Show">
+                    <div class="slide-info">
+                        <h3>Runway Innovation</h3>
+                        <p>Artistic storytelling through couture</p>
+                    </div>
+                </div>
+               
+                <button class="gallery-nav next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+           
+            <div class="gallery-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content booking-modal">
+            <span class="close" onclick="closeBooking()">&times;</span>
+            <h2><i class="fas fa-gem"></i> Book Couture Consultation</h2>
+           
+            <form id="bookingForm" onsubmit="handleBooking(event)">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-shopping-bag"></i> Service Type</label>
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option value="couture">Haute Couture</option>
+                        <option value="ready">Ready-to-Wear</option>
+                        <option value="bridal">Bridal Collection</option>
+                        <option value="custom">Custom Design</option>
+                    </select>
+                </div>
+               
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Request Appointment
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="manish.js"></script>
+</body>
+</html>

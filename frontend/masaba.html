@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Masaba Gupta</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="manish.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="designer-card">
+        <div class="profile-section">
+            <!-- Profile Image - Clickable -->
+            <div class="img-container">
+                <img src="Masaba Gupta.jpg" 
+                     alt="Masaba Gupta" 
+                     onclick="openLightbox(this.src)">
+                <div class="zoom-icon">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            
+            <h2>Masaba Gupta</h2>
+            
+            <div class="badges">
+                <span class="badge"><i class="fas fa-palette"></i> Print Queen</span>
+                <span class="badge"><i class="fas fa-crown"></i> Youth Icon</span>
+            </div>
+
+            <p><b>Country:</b> India</p>
+            <p><b>Specialty:</b> Bold Prints & Contemporary Ethnic Wear</p>
+            <p><b>Famous For:</b> Masaba Print, Tomato motif, Modern sarees</p>
+            <p><b>Brand Founded:</b> 2009</p>
+        </div>
+
+       
+
+        <div class="about-section">
+            <h3><i class="fas fa-user-tie"></i> About</h3>
+            <p>
+                Masaba Gupta is one of India's youngest and most vibrant fashion designers,
+                known for her bold, unconventional prints and modern take on Indian ethnic wear.
+                Daughter of actress Neena Gupta and cricketer Vivian Richards, she has carved
+                her own niche with her eponymous label "The House of Masaba" and is celebrated
+                for her distinctive aesthetic that blends Indian textiles with contemporary silhouettes.
+            </p>
+        </div>
+
+        <div class="achievements">
+            <h3><i class="fas fa-trophy"></i> Major Achievements</h3>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Youngest designer to showcase at Lakme Fashion Week</li>
+                <li><i class="fas fa-check-circle"></i> Featured in Forbes 30 Under 30 Asia list</li>
+                <li><i class="fas fa-check-circle"></i> Collaborated with international brands like Maybelline and Puma</li>
+                <li><i class="fas fa-check-circle"></i> Successfully launched diffusion line Masaba Lite</li>
+                <li><i class="fas fa-check-circle"></i> Star of Netflix series "Masaba Masaba" showcasing her journey</li>
+            </ul>
+        </div>
+
+        <div class="social-links">
+            <h3>Connect</h3>
+            <div class="social-icons">
+                <a href="https://instagram.com/masabagupta" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://houseofmasaba.com" target="_blank" class="social-icon">
+                    <i class="fas fa-globe"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Simple Lightbox - Fakt Image -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Full size">
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content gallery-modal">
+            <span class="close" onclick="closeGallery()">&times;</span>
+            <h2>Signature Collections</h2>
+            
+            <div class="gallery-container">
+                <button class="gallery-nav prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="gallery-slide active">
+                    <img src="https://i.pinimg.com/1200x/1a/2b/3c/1a2b3c4d5e6f7g8h9i0j.jpg" alt="Masaba Print Collection">
+                    <div class="slide-info">
+                        <h3>Iconic Masaba Prints</h3>
+                        <p>Bold tomato motifs, camera prints, and ethnic fusion</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/2b/3c/4d/2b3c4d5e6f7g8h9i0j1k.jpg" alt="Modern Sarees">
+                    <div class="slide-info">
+                        <h3>Contemporary Sarees</h3>
+                        <p>Reinvented six-yard elegance for the modern woman</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/3c/4d/5e/3c4d5e6f7g8h9i0j1k2l.jpg" alt="Masaba Lite">
+                    <div class="slide-info">
+                        <h3>Masaba Lite</h3>
+                        <p>Accessible fashion with signature prints</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/4d/5e/6f/4d5e6f7g8h9i0j1k2l3m.jpg" alt="Celebrity Style">
+                    <div class="slide-info">
+                        <h3>Celebrity Favorites</h3>
+                        <p>Loved by Bollywood's young generation</p>
+                    </div>
+                </div>
+                
+                <button class="gallery-nav next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="gallery-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content booking-modal">
+            <span class="close" onclick="closeBooking()">&times;</span>
+            <h2><i class="fas fa-gem"></i> Book Private Consultation</h2>
+            
+            <form id="bookingForm" onsubmit="handleBooking(event)">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-phone"></i> Phone</label>
+                    <input type="tel" placeholder="+91 98765 43210" required>
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-shopping-bag"></i> Service Type</label>
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option value="bridal">Bridal Wear</option>
+                        <option value="occasion">Occasion Wear</option>
+                        <option value="pret">Pret Collection</option>
+                        <option value="custom">Custom Print Design</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-calendar"></i> Preferred Date</label>
+                    <input type="date" required>
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-comment"></i> Special Requirements</label>
+                    <textarea placeholder="Tell us about your dream outfit..." rows="3"></textarea>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Request Appointment
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="manish.js"></script>
+</body>
+</html>

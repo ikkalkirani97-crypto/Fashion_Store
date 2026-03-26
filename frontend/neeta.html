@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Neeta Lulla</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="manish.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="designer-card">
+        <div class="profile-section">
+            <!-- Profile Image -->
+            <div class="img-container">
+                <img src="Neeta Lulla.jpg"
+                     alt="Neeta Lulla"
+                     onclick="openLightbox(this.src)">
+                <div class="zoom-icon">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+           
+            <h2>Neeta Lulla</h2>
+           
+            <div class="badges">
+                <span class="badge"><i class="fas fa-film"></i> Costume Queen</span>
+                <span class="badge"><i class="fas fa-crown"></i> Bridal Specialist</span>
+            </div>
+
+            <p><b>Country:</b> India</p>
+            <p><b>Specialty:</b> Film Costume Design & Bridal Couture</p>
+            <p><b>Famous For:</b> Designing costumes for epic Bollywood films</p>
+            <p><b>Brand Founded:</b> 1985</p>
+        </div>
+
+        <div class="about-section">
+            <h3><i class="fas fa-user-tie"></i> About</h3>
+            <p>
+                Neeta Lulla is one of India's most celebrated fashion designers
+                and costume stylists, with a career spanning over three decades.
+                She is renowned for designing iconic costumes for Bollywood films
+                and historical epics. Her bridal collections are known for their
+                grandeur, intricate embroidery, and regal aesthetics.
+            </p>
+        </div>
+
+        <div class="achievements">
+            <h3><i class="fas fa-trophy"></i> Major Achievements</h3>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Designed costumes for over 300 films</li>
+                <li><i class="fas fa-check-circle"></i> Four-time National Film Award winner for Best Costume Design</li>
+                <li><i class="fas fa-check-circle"></i> Styled iconic films like Devdas & Jodhaa Akbar</li>
+                <li><i class="fas fa-check-circle"></i> Renowned for luxurious bridal couture collections</li>
+                <li><i class="fas fa-check-circle"></i> Dressed leading Bollywood celebrities & beauty queens</li>
+            </ul>
+        </div>
+
+        <div class="social-links">
+            <h3>Connect</h3>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/neeta_lulla/" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://neetlulla.com/" target="_blank" class="social-icon">
+                    <i class="fas fa-globe"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Full size">
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content gallery-modal">
+            <span class="close" onclick="closeGallery()">&times;</span>
+            <h2>Signature Works</h2>
+           
+            <div class="gallery-container">
+                <button class="gallery-nav prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+               
+                <div class="gallery-slide active">
+                    <img src="https://i.pinimg.com/1200x/2a/3b/4c/2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d.jpg" alt="Devdas Costumes">
+                    <div class="slide-info">
+                        <h3>Devdas (2002)</h3>
+                        <p>Opulent traditional costumes with intricate detailing</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/3b/4c/5d/3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e.jpg" alt="Jodhaa Akbar Costumes">
+                    <div class="slide-info">
+                        <h3>Jodhaa Akbar (2008)</h3>
+                        <p>Royal Mughal-inspired ensembles</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/4c/5d/6e/4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f.jpg" alt="Bridal Collection">
+                    <div class="slide-info">
+                        <h3>Bridal Couture</h3>
+                        <p>Regal lehengas & contemporary bridal wear</p>
+                    </div>
+                </div>
+               
+                <button class="gallery-nav next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+           
+            <div class="gallery-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content booking-modal">
+            <span class="close" onclick="closeBooking()">&times;</span>
+            <h2><i class="fas fa-gem"></i> Book Design Consultation</h2>
+           
+            <form id="bookingForm" onsubmit="handleBooking(event)">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-shopping-bag"></i> Service Type</label>
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option value="bridal">Bridal Couture</option>
+                        <option value="film">Film Costume Design</option>
+                        <option value="occasion">Occasion Wear</option>
+                        <option value="custom">Custom Design</option>
+                    </select>
+                </div>
+               
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Request Appointment
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="manish.js"></script>
+</body>
+</html>

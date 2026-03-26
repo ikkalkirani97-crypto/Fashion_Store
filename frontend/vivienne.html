@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vivienne Westwood</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="manish.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="designer-card">
+        <div class="profile-section">
+            <!-- Profile Image -->
+            <div class="img-container">
+                <img src="Vivienne Westwood.jpg"
+                     alt="Vivienne Westwood"
+                     onclick="openLightbox(this.src)">
+                <div class="zoom-icon">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+           
+            <h2>Vivienne Westwood</h2>
+           
+            <div class="badges">
+                <span class="badge"><i class="fas fa-bolt"></i> Punk Pioneer</span>
+                <span class="badge"><i class="fas fa-crown"></i> British Icon</span>
+            </div>
+
+            <p><b>Country:</b> United Kingdom</p>
+            <p><b>Specialty:</b> Punk Fashion & Avant-Garde Couture</p>
+            <p><b>Famous For:</b> Punk Movement & Orb Logo</p>
+            <p><b>Brand Founded:</b> 1971</p>
+        </div>
+
+        <div class="about-section">
+            <h3><i class="fas fa-user-tie"></i> About</h3>
+            <p>
+                Vivienne Westwood was a revolutionary British designer who brought
+                punk fashion into the mainstream. Known for rebellious aesthetics,
+                corsetry, tartan fabrics, and political activism, she reshaped the
+                fashion industry with bold statements and fearless creativity.
+                Her designs blended history with modern subculture influences.
+            </p>
+        </div>
+
+        <div class="achievements">
+            <h3><i class="fas fa-trophy"></i> Major Achievements</h3>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Key figure in the 1970s British punk movement</li>
+                <li><i class="fas fa-check-circle"></i> Popularized corsets as outerwear</li>
+                <li><i class="fas fa-check-circle"></i> Awarded Dame Commander of the Order of the British Empire</li>
+                <li><i class="fas fa-check-circle"></i> Known for activism in climate & human rights causes</li>
+                <li><i class="fas fa-check-circle"></i> Created the iconic Orb logo</li>
+            </ul>
+        </div>
+
+        <div class="social-links">
+            <h3>Connect</h3>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/viviennewestwood/" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.viviennewestwood.com/" target="_blank" class="social-icon">
+                    <i class="fas fa-globe"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Full size">
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content gallery-modal">
+            <span class="close" onclick="closeGallery()">&times;</span>
+            <h2>Signature Collections</h2>
+           
+            <div class="gallery-container">
+                <button class="gallery-nav prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+               
+                <div class="gallery-slide active">
+                    <img src="https://i.pinimg.com/1200x/23/45/67/234567890abcdef1234567890abcdef1.jpg" alt="Punk Collection">
+                    <div class="slide-info">
+                        <h3>Punk Collection</h3>
+                        <p>Rebellious designs defining a generation</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/34/56/78/34567890abcdef1234567890abcdef12.jpg" alt="Corset Designs">
+                    <div class="slide-info">
+                        <h3>Corset Revival</h3>
+                        <p>Historic silhouettes reimagined boldly</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/45/67/89/4567890abcdef1234567890abcdef123.jpg" alt="Tartan Style">
+                    <div class="slide-info">
+                        <h3>Tartan & Heritage</h3>
+                        <p>British tradition with punk attitude</p>
+                    </div>
+                </div>
+               
+                <button class="gallery-nav next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+           
+            <div class="gallery-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content booking-modal">
+            <span class="close" onclick="closeBooking()">&times;</span>
+            <h2><i class="fas fa-gem"></i> Book Style Consultation</h2>
+           
+            <form id="bookingForm" onsubmit="handleBooking(event)">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-shopping-bag"></i> Service Type</label>
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option value="couture">Haute Couture</option>
+                        <option value="ready">Ready-to-Wear</option>
+                        <option value="bridal">Bridal Collection</option>
+                        <option value="custom">Custom Design</option>
+                    </select>
+                </div>
+               
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Request Appointment
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="manish.js"></script>
+</body>
+</html>

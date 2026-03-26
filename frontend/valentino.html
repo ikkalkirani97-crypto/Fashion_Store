@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Valentino Garavani</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="manish.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="designer-card">
+        <div class="profile-section">
+            <!-- Profile Image -->
+            <div class="img-container">
+                <img src="Valentino Garavani2.jpg"
+                     alt="Valentino Garavani"
+                     onclick="openLightbox(this.src)">
+                <div class="zoom-icon">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+           
+            <h2>Valentino Garavani</h2>
+           
+            <div class="badges">
+                <span class="badge"><i class="fas fa-heart"></i> King of Red</span>
+                <span class="badge"><i class="fas fa-gem"></i> Haute Couture Icon</span>
+            </div>
+
+            <p><b>Country:</b> Italy</p>
+            <p><b>Specialty:</b> Haute Couture & Luxury Fashion</p>
+            <p><b>Famous For:</b> Signature "Valentino Red" gowns</p>
+            <p><b>Brand Founded:</b> 1960</p>
+        </div>
+
+        <div class="about-section">
+            <h3><i class="fas fa-user-tie"></i> About</h3>
+            <p>
+                Valentino Garavani is one of Italy’s most legendary fashion designers,
+                celebrated for his timeless elegance and glamorous couture creations.
+                Known for his signature Valentino Red gowns, his designs embody
+                sophistication, romance, and impeccable craftsmanship. He dressed
+                royalty, Hollywood stars, and global icons, defining luxury fashion
+                for decades.
+            </p>
+        </div>
+
+        <div class="achievements">
+            <h3><i class="fas fa-trophy"></i> Major Achievements</h3>
+            <ul>
+                <li><i class="fas fa-check-circle"></i> Founded the House of Valentino in Rome (1960)</li>
+                <li><i class="fas fa-check-circle"></i> Dressed celebrities like Elizabeth Taylor & Jacqueline Kennedy</li>
+                <li><i class="fas fa-check-circle"></i> Popularized the iconic Valentino Red shade</li>
+                <li><i class="fas fa-check-circle"></i> Awarded numerous international fashion honors</li>
+                <li><i class="fas fa-check-circle"></i> Built one of the world’s most prestigious couture houses</li>
+            </ul>
+        </div>
+
+        <div class="social-links">
+            <h3>Connect</h3>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/maisonvalentino/" target="_blank" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.valentino.com/" target="_blank" class="social-icon">
+                    <i class="fas fa-globe"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Full size">
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <div class="modal-content gallery-modal">
+            <span class="close" onclick="closeGallery()">&times;</span>
+            <h2>Signature Creations</h2>
+           
+            <div class="gallery-container">
+                <button class="gallery-nav prev" onclick="changeSlide(-1)">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+               
+                <div class="gallery-slide active">
+                    <img src="Valentino Garavani1.jpg">
+                    <div class="slide-info">
+                        <h3>Valentino Red Gown</h3>
+                        <p>The iconic shade symbolizing passion & elegance</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/3c/4d/5e/3c4d5e6f7g8h9i0j1k2l3m4n5o6p7q8r.jpg" alt="Haute Couture">
+                    <div class="slide-info">
+                        <h3>Haute Couture Collection</h3>
+                        <p>Exquisite craftsmanship & timeless silhouettes</p>
+                    </div>
+                </div>
+               
+                <div class="gallery-slide">
+                    <img src="https://i.pinimg.com/1200x/4d/5e/6f/4d5e6f7g8h9i0j1k2l3m4n5o6p7q8r9s.jpg" alt="Evening Elegance">
+                    <div class="slide-info">
+                        <h3>Evening Elegance</h3>
+                        <p>Romantic gowns for global red carpets</p>
+                    </div>
+                </div>
+               
+                <button class="gallery-nav next" onclick="changeSlide(1)">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+           
+            <div class="gallery-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content booking-modal">
+            <span class="close" onclick="closeBooking()">&times;</span>
+            <h2><i class="fas fa-gem"></i> Book Couture Appointment</h2>
+           
+            <form id="bookingForm" onsubmit="handleBooking(event)">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+               
+                <div class="form-group">
+                    <label><i class="fas fa-shopping-bag"></i> Service Type</label>
+                    <select required>
+                        <option value="">Select Service</option>
+                        <option value="couture">Haute Couture</option>
+                        <option value="evening">Evening Gown</option>
+                        <option value="bridal">Bridal Collection</option>
+                        <option value="custom">Custom Design</option>
+                    </select>
+                </div>
+               
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Request Appointment
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="manish.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "fashionstore",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "node backend/server.js",
+    "frontend": "npx live-server frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "dependencies": {
+    "firebase": "^12.11.0"
+  }
+}
